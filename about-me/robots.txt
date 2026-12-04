@@ -1,27 +1,5 @@
-# Allow major search engines
-User-agent: Googlebot
-Disallow: 
-
-User-agent: Bingbot
-Disallow: 
-
-User-agent: Slurp
-Disallow: 
-
-User-agent: DuckDuckBot
-Disallow: 
-
-User-agent: Baiduspider
-Disallow: 
-
-User-agent: YandexBot
-Disallow: 
-
-User-agent: Applebot
-Disallow: 
-
-# Block all other bots and crawlers
+# Allow all search engines and AI crawlers
 User-agent: *
-Disallow: /
+Allow: /
 
-Sitemap: https://gijswillemsen.nl/sitemap.xml
+Sitemap: https://gijswillemsen.nl/sitemap.xmlpu
